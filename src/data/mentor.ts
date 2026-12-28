@@ -63,9 +63,9 @@ export const mentorProfile: MentorProfile = {
     "Pharmaceutical research mentorship focused on connecting scientific concepts, industry perspectives and academic project development.",
   description:
     "Shivaji Bamne is a Pharmaceutical Research & Development Professional whose LinkedIn profile reflects experience in Formulation Development, Technology Transfer, and Product Lifecycle Management. Alongside these areas, Drug Discovery is retained as an additional specialisation separately confirmed for PharmaMentor. Through academic interactions and university guest lectures, he supports pharmacy students in understanding research concepts and navigating their final-year academic projects.",
-  photoSrc: null,
+  photoSrc: "/images/shivaji-bamne.png",
   photoAlt:
-    "Professional portrait of Shivaji Bamne, Pharmaceutical Research & Development Professional",
+    "Shivaji Bamne – Pharmaceutical Research and Development Professional",
   professionalAreas: [
     {
       id: "formulation-development",
