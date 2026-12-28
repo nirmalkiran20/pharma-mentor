@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { mentorProfile } from "@/data/mentor";
 import { siteConfig } from "@/data/site";
 
 /**
@@ -61,20 +62,33 @@ export const siteMetadata: Metadata = {
 };
 
 /**
- * Generates Schema.org JSON-LD structured data using only confirmed facts.
+ * Generates Schema.org JSON-LD structured data using only confirmed facts
+ * and profile-indicated descriptors (no unverified degrees, titles, or publications).
  */
 export function buildStructuredData() {
   return {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    name: siteConfig.name,
-    description: siteConfig.description,
-    ...(SITE_URL ? { url: SITE_URL } : {}),
-    knowsAbout: siteConfig.specialisations.map((s) => s.title),
-    audience: {
-      "@type": "EducationalAudience",
-      educationalRole: "student",
-      audienceType: siteConfig.audience,
-    },
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        name: siteConfig.name,
+        description: siteConfig.description,
+        ...(SITE_URL ? { url: SITE_URL } : {}),
+        knowsAbout: siteConfig.specialisations.map((s) => s.title),
+        audience: {
+          "@type": "EducationalAudience",
+          educationalRole: "student",
+          audienceType: siteConfig.audience,
+        },
+      },
+      {
+        "@type": "Person",
+        name: mentorProfile.name,
+        description:
+          "Pharmaceutical Research & Development Professional with focus areas in Pharmaceutical Formulation Development, Technology Transfer, Product Lifecycle Management, and Drug Discovery.",
+        sameAs: [mentorProfile.linkedInUrl],
+        knowsAbout: mentorProfile.professionalAreas.map((area) => area.title),
+      },
+    ],
   };
 }
