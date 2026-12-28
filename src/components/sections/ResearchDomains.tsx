@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, FlaskConical, Info, Microscope } from "lucide-react";
+import { ArrowRight, FlaskConical, Microscope } from "lucide-react";
 import { researchDomains } from "@/data/domains";
 import {
   Badge,
@@ -121,16 +121,6 @@ export function ResearchDomains() {
             );
           })}
         </div>
-
-        {/* Scope Clarification Note */}
-        <p className="mt-8 flex items-start gap-2.5 rounded-xl border border-line bg-canvas px-4 py-3 text-xs leading-5 text-ink-muted sm:items-center sm:text-sm">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-blue sm:mt-0" aria-hidden="true" />
-          <span>
-            Listed concepts are educational research topics for academic study and
-            project exploration. Confirmed mentor specialisations are strictly
-            Pharmaceutical Formulation Development and Drug Discovery.
-          </span>
-        </p>
       </Container>
     </Section>
   );

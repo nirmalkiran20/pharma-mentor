@@ -20,6 +20,7 @@
   --text-muted: #5c7288;
   --border-subtle: #d9e2ec;
   --border-strong: #bcccdc;
+  --section-divider: #e2e8f0;
 }
 
 @theme inline {
@@ -43,6 +44,7 @@
   --color-ink-muted: var(--text-muted);
   --color-line: var(--border-subtle);
   --color-line-strong: var(--border-strong);
+  --color-divider: var(--section-divider);
 
   /* Typography */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
@@ -94,6 +96,11 @@ h6 {
 :focus-visible {
   outline: 2px solid var(--brand-teal);
   outline-offset: 2px;
+}
+
+/* Consistent 1px horizontal divider between major homepage sections */
+main > section + section {
+  border-top: 1px solid var(--section-divider);
 }
 
 @media (prefers-reduced-motion: reduce) {

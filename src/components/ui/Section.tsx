@@ -11,7 +11,7 @@ export interface SectionProps extends ComponentPropsWithoutRef<"section"> {
 
 const toneClasses: Record<SectionTone, string> = {
   default: "bg-canvas text-ink",
-  surface: "bg-surface text-ink border-y border-line/70",
+  surface: "bg-surface text-ink",
   tinted: "bg-blue-soft/45 text-ink",
   navy: "bg-navy text-white",
 };

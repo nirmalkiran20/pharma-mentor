@@ -17,7 +17,7 @@ export function Hero() {
       tone="default"
       spacing="default"
       aria-labelledby="hero-heading"
-      className="relative overflow-hidden border-b border-line/70 pt-14 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28"
+      className="relative overflow-hidden pt-14 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28"
     >
       {/* Subtle scientific backdrop wash */}
       <div
