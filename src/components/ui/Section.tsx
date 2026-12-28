@@ -7,6 +7,7 @@ type SectionSpacing = "compact" | "default" | "spacious";
 export interface SectionProps extends ComponentPropsWithoutRef<"section"> {
   tone?: SectionTone;
   spacing?: SectionSpacing;
+  bottomDivider?: boolean;
 }
 
 const toneClasses: Record<SectionTone, string> = {
@@ -25,6 +26,7 @@ const spacingClasses: Record<SectionSpacing, string> = {
 export function Section({
   tone = "default",
   spacing = "default",
+  bottomDivider = true,
   className,
   children,
   ...props
@@ -35,6 +37,7 @@ export function Section({
         "relative w-full scroll-mt-20",
         toneClasses[tone],
         spacingClasses[spacing],
+        bottomDivider && "border-b border-solid border-divider",
         className
       )}
       {...props}

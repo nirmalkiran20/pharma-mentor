@@ -30,6 +30,7 @@ export function ContactSection() {
     <Section
       id="contact"
       tone="tinted"
+      bottomDivider={false}
       aria-labelledby="contact-heading"
     >
       <Container>
